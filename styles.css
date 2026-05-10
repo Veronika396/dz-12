@@ -1,0 +1,62 @@
+h1 {
+    font-family: Montserrat;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 96px;
+    leading-trim: NONE;
+    line-height: 35px;
+    letter-spacing: 7%;
+    text-align: center;
+    vertical-align: middle;
+    color: rgba(38, 1, 1, 1);
+}
+
+p {
+    font-family: Montserrat;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 24px;
+    leading-trim: NONE;
+    line-height: 29px;
+    letter-spacing: 5%;
+    color: rgba(38, 1, 1, 1);
+    width: 751px;
+}
+
+section {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 134px;
+    margin-top: 50px;
+}
+
+.bob {
+    width: 567px;
+    height: 421px;
+    display: grid;
+    grid-template-columns: auto auto;
+    grid-template-rows: auto auto;
+    gap: 30px;
+}
+
+.bob p {
+    width: 274px;
+    font-family: Montserrat;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 20px;
+}
+
+h2 {
+    font-family: Montserrat;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 96px;
+   /* background: linear-gradient(88.25deg, #8C0303, #260101); градієнт */
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+rotate: -180deg;
+
+}
